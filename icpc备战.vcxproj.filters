@@ -1,0 +1,2173 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="头文件\天梯赛选拔赛">
+      <UniqueIdentifier>{b79a0dd2-f311-40f9-8784-b646e542b7a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="洛谷 2023 官方题单（1~4 月）">
+      <UniqueIdentifier>{6ace3157-7390-4b4c-9a9a-aa2d11018ed1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="洛谷动态规划训练">
+      <UniqueIdentifier>{85ce3dff-4a1e-418b-815b-ffff90602a35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="洛谷动态规划训练\0x1 暴力dp">
+      <UniqueIdentifier>{b8dada13-237b-4930-b179-766db11cce83}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="洛谷 2023 官方题单（1~4 月）\【LGR-129】洛谷 1 月月赛 &amp;「Immortal°」Round 1 Div.2">
+      <UniqueIdentifier>{7c03c398-d579-4c56-bcc2-97c1c748e7ee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="洛谷 2023 官方题单（1~4 月）\【LGR-128】梦熊信奥联盟 1 月普及组月赛">
+      <UniqueIdentifier>{b4e7d0a9-4683-462b-8bc1-091def48766a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="洛谷动态规划训练\0x2 树形dp">
+      <UniqueIdentifier>{6e9e10b5-9592-4ab5-a262-21207221ea40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="洛谷图论">
+      <UniqueIdentifier>{476c3fab-c382-4af8-b5f1-7a956fb02c8d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集">
+      <UniqueIdentifier>{6e771ea2-dbf4-479d-8134-e4f5a9c7a231}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L2">
+      <UniqueIdentifier>{fcd9451c-e0a7-4e1a-8c50-77604bf1caba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L1">
+      <UniqueIdentifier>{99ff91cd-0732-44f4-8671-80c8e6f2acc7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L2\4.8">
+      <UniqueIdentifier>{30dd845e-886f-473f-9571-b24be3d5f8fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L1\4.8">
+      <UniqueIdentifier>{1220d597-395e-4321-81d3-a4cb0e2efab5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L3">
+      <UniqueIdentifier>{80ef98ab-2421-4a18-9704-971ac6346e41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L3\4.8">
+      <UniqueIdentifier>{f8b94cd1-222b-4e22-91b7-50ea9479ce55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L1\4.9">
+      <UniqueIdentifier>{4335c150-1b30-485b-b7ce-68e1ecb17412}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L2\4.9">
+      <UniqueIdentifier>{69384821-7635-4f7b-8fc1-d15d342de475}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L3\4.9">
+      <UniqueIdentifier>{89a6d71b-b4e6-447c-b890-8295c9f54d88}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L2\4.10">
+      <UniqueIdentifier>{0a89c58a-90bb-4fbc-90fb-d06f7b62acb4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L3\4.10">
+      <UniqueIdentifier>{aa8db804-de44-4d91-a225-c79a1034d75b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L1\4.10">
+      <UniqueIdentifier>{c7095416-4097-48f5-8479-42f339da654e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L2\4.11">
+      <UniqueIdentifier>{0ccb7c5b-39d9-4b62-a06b-a61cfc58fd8d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L1\4.12">
+      <UniqueIdentifier>{00fe907d-7506-4965-baa7-03c159d3a5e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L1\4.11">
+      <UniqueIdentifier>{9eb28cfd-8cfb-4a6d-a139-b83e782a5c68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L2\4.12">
+      <UniqueIdentifier>{278f8c0f-9a53-4824-99d3-f0c66f6312fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L3\4.12">
+      <UniqueIdentifier>{669af92a-774e-4aab-91d9-617ab0ff9a85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="洛谷刷题练">
+      <UniqueIdentifier>{2c341c4c-d934-41f9-a2cd-22e6293fee34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="洛谷刷题练\黄题练-普及 / 提高 -">
+      <UniqueIdentifier>{136e5403-e390-439f-a854-ae778edab902}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="洛谷刷题练\橙题练-普及 -">
+      <UniqueIdentifier>{48197a3d-956b-47f7-b0f8-9d485dd81661}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="洛谷刷题练\绿题练-普及 + / 提高">
+      <UniqueIdentifier>{4f49ccfd-292b-42b7-a2e5-ed154519fb21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L2\4.13">
+      <UniqueIdentifier>{38d19592-44b2-4f0f-9dcf-47e7ec511a07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L3\4.14">
+      <UniqueIdentifier>{fc998431-5a40-4f8d-98a0-979b305fe541}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cf刷题练">
+      <UniqueIdentifier>{323fa63c-5cf5-4776-b421-4dcb3bdae3b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="天梯赛训练集\L3\4.15">
+      <UniqueIdentifier>{37e0f850-ac26-436a-a5c8-da6959d9409c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cf每日一题">
+      <UniqueIdentifier>{152bf0fe-af02-43de-af5d-4de2540f764e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cf每日一题\2022">
+      <UniqueIdentifier>{0701715c-d11e-48f6-9d70-395b2a5102e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cf每日一题\2025">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="cf每日一题\2026">
+      <UniqueIdentifier>{0a0b5f36-aacc-4cf1-8bcd-60186655ed63}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cf每日一题\2026\1月">
+      <UniqueIdentifier>{a549cfec-e001-422c-b28b-309de8bcd0dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cf每日一题\2026\2月">
+      <UniqueIdentifier>{5a34e3c9-ad95-4491-9d5b-88f3e211083d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cf每日一题\2026\3月">
+      <UniqueIdentifier>{9166c799-9546-4dd6-b82d-48379dfc246c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cf每日一题\2026\4月">
+      <UniqueIdentifier>{1cc6fe3a-6365-4bb3-bb21-b5351a784600}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练">
+      <UniqueIdentifier>{f216079e-6b6c-4c95-a153-0b0371b3e4b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\五月">
+      <UniqueIdentifier>{403a800f-e6f0-4f86-838e-de2fb3afad70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\四月">
+      <UniqueIdentifier>{9e3c23c9-9d3c-4a83-91da-147e196632e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\四月\4.15">
+      <UniqueIdentifier>{62232282-b353-4b95-875a-181b68777c49}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\四月\4.16">
+      <UniqueIdentifier>{76d5e75f-744f-45a7-906a-e87bc8ae5e8f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\四月\4.17">
+      <UniqueIdentifier>{6f479a46-95c6-4f26-bc36-5809ea31ccff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\四月\4.21">
+      <UniqueIdentifier>{2769af18-472b-4406-89a4-b9f7ba9cb050}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\四月\4.22">
+      <UniqueIdentifier>{45094f96-5008-4f0c-9c64-8c9953658484}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\四月\4.23">
+      <UniqueIdentifier>{026db7d1-dec2-47c5-99a9-68a93010914d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\四月\4.24">
+      <UniqueIdentifier>{6eef8d6a-6f7d-4196-9b45-b359618ab5e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\四月\4.25">
+      <UniqueIdentifier>{b1ade8cc-f79c-405b-882a-c9beabea900b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\四月\4.27">
+      <UniqueIdentifier>{29abcd70-f69c-4df5-b2d4-762de308f88f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\四月\4.28">
+      <UniqueIdentifier>{2d55ff39-5c70-4d29-b5bd-29a454c46256}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\四月\4.29">
+      <UniqueIdentifier>{030fa50b-32a4-4fe0-a7db-a6233dc0b483}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\四月\4.30">
+      <UniqueIdentifier>{4be097a6-30cd-4cfe-87f4-6eb271775f46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\五月\5.5">
+      <UniqueIdentifier>{b83282d2-35d2-4b54-b261-eb2e3653e62f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\五月\5.6">
+      <UniqueIdentifier>{8cbacac0-a196-4a51-9eab-aa11d365334a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\五月\5.7">
+      <UniqueIdentifier>{c744369b-69bf-41a0-95d5-d40fb97c902e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\五月\5.8">
+      <UniqueIdentifier>{f1ea4bdd-a707-4e2f-b018-94a1c3ce6300}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\五月\5.11">
+      <UniqueIdentifier>{a532ee21-2fe9-4bda-a58d-61bee219258c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\五月\5.14">
+      <UniqueIdentifier>{12a4ebdb-c76e-442a-a582-7531449edb13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\五月\5.13">
+      <UniqueIdentifier>{a66e0aed-7046-490e-b526-20d9c5537289}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="gdcpc">
+      <UniqueIdentifier>{d31c16ad-2518-459c-8ebc-aafabb0a5bfc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="洛谷 Part 2 基础算法">
+      <UniqueIdentifier>{3d35074f-a1f7-4241-8f99-5d292ce3c939}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\五月\5.19">
+      <UniqueIdentifier>{fb97a709-8bac-49be-b475-4ce6067cd8e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\五月\5.20">
+      <UniqueIdentifier>{f1d781d0-62f3-47e2-a992-7cfd9b45240a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\五月\5.20\cf2230%28div2%29">
+      <UniqueIdentifier>{22695785-a679-4a70-9085-8dddbfb62b5e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\五月\5.21">
+      <UniqueIdentifier>{f594b920-ed9c-473a-a2c9-53796d4ff289}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\五月\5.22">
+      <UniqueIdentifier>{86eb1573-f4a7-4fad-a609-5441a06d6bc7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cf刷题练\模拟赛">
+      <UniqueIdentifier>{d6e791ff-a40d-4624-983d-ff4913d30dfa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="gxcpc">
+      <UniqueIdentifier>{2f21ab9c-5a04-407e-9363-0a15da903a49}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="2026蓝桥杯国赛">
+      <UniqueIdentifier>{4982c449-7bf5-459d-992f-43992958520c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="2026蓝桥杯国赛\6.2">
+      <UniqueIdentifier>{7e181314-6aa0-40ab-9888-61862cb3b532}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="2026蓝桥杯国赛\6.3">
+      <UniqueIdentifier>{fd138864-6557-4a3f-a5ae-0c6012334cc3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="2026蓝桥杯国赛\6.4">
+      <UniqueIdentifier>{bcdda599-0e7f-401d-a035-86af9d568f7e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="2026蓝桥杯国赛\6.5">
+      <UniqueIdentifier>{e3be4923-f181-44e1-884e-1157878ffe29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\六月">
+      <UniqueIdentifier>{b93da506-674b-4587-87a0-af5b1f463ccf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\六月\6.10">
+      <UniqueIdentifier>{4108a279-8f22-486d-90b3-14700a10ca40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\六月\6.11">
+      <UniqueIdentifier>{e62b9e39-5899-4d6e-9ea3-33f44af10001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\六月\6.12">
+      <UniqueIdentifier>{f35c3773-8bc3-4e61-83b6-747def3f99bc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛">
+      <UniqueIdentifier>{cb5496b9-14d2-44dc-be5f-18c446b1f357}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\cf比赛">
+      <UniqueIdentifier>{c5ace4d9-9594-432d-83ae-c1b0e1415a2b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\cf比赛\Codeforces Round 1080 %28Div. 3%29">
+      <UniqueIdentifier>{659b49d8-af52-48a2-bbe3-7650fccd3849}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\cf比赛\Codeforces Round 1089 %28Div. 2%29">
+      <UniqueIdentifier>{e34ee2e7-33ac-4712-bc07-97769987fed7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\cf比赛\6.9-Educational Codeforces Round 191 %28Rated for Div. 2%29">
+      <UniqueIdentifier>{525c34af-bdb8-4846-947d-8ee1e188ec06}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\洛谷比赛">
+      <UniqueIdentifier>{33c26a71-7e13-496a-8c9b-ca4bb919ac3e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\洛谷比赛\6.13-【LGR-286-Div.3】洛谷基础赛 #35 &amp; MierOI Round 2">
+      <UniqueIdentifier>{94f1cf19-44a7-4320-9d4e-a6f26d8069a5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛">
+      <UniqueIdentifier>{4ed39fb9-f52a-4e0e-9a55-d94aaa60fde1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\1.23-牛客练习赛148">
+      <UniqueIdentifier>{ba7b67f5-1d5d-457c-a0aa-b597927809dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\1.25-牛客周赛 Round 128">
+      <UniqueIdentifier>{5aa309ee-941c-417a-8a0c-dc64d19a866d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\1.30-牛客小白月赛128">
+      <UniqueIdentifier>{f387dcf4-13b5-4966-a4ca-05106e4bb2fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\2.8-牛客周赛 Round 130">
+      <UniqueIdentifier>{c4205dfb-0890-4065-bdc8-dc0b97d0c4d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\3.15-牛客周赛 Round 135">
+      <UniqueIdentifier>{26e0eed1-5c28-4902-9798-c6208fc87c86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\3.20-牛客小白月赛130">
+      <UniqueIdentifier>{bbe67866-a10b-4da7-a46f-36e3465620da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\3.21-蓝桥杯多校模拟赛">
+      <UniqueIdentifier>{6c854566-c865-4f0a-932a-5323ac712c86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\3.27-牛客练习赛150">
+      <UniqueIdentifier>{5ae11a3e-8250-447a-8a7a-e5cdac46c81f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\3.29-“⌬杯”蓝桥杯大赛省赛模拟赛">
+      <UniqueIdentifier>{15bef53f-5062-440c-a24c-ecfa7eafcadd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\3.29-牛客周赛 Round 137">
+      <UniqueIdentifier>{60e43550-78f0-41a2-bdc7-7065c083a862}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\4.5-牛客周赛 Round 138">
+      <UniqueIdentifier>{38ac7906-b59b-4c3a-9901-98ff233ee075}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\4.10-牛客小白月赛131">
+      <UniqueIdentifier>{c55018be-77b6-4692-b94e-fd8e7ba3e10a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\4.12-牛客周赛 Round 139">
+      <UniqueIdentifier>{78070532-617c-4ca5-a594-7e27717fd7e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\4.17-牛客练习赛151">
+      <UniqueIdentifier>{07f79dc8-e3ea-4e46-905b-4f40ae893cc9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\4.19-牛客周赛 Round 140">
+      <UniqueIdentifier>{5ae44453-fd0e-49d1-9fa8-bc6784cea78c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\4.24-牛客练习赛152">
+      <UniqueIdentifier>{8f537da9-9c3c-48fc-b08c-cb9f96fe57e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\5.8-牛客小白月赛132">
+      <UniqueIdentifier>{72b216ab-43d1-4add-a804-a2d32c598dcc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\5.15-牛客挑战赛88">
+      <UniqueIdentifier>{28cfe2b4-cdf1-4eab-a9f5-a50a94855fbd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\5.22-牛客练习赛153">
+      <UniqueIdentifier>{3919d161-bcb6-4483-8756-0e6e4dbb0839}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\5.24-牛客周赛 Round 145">
+      <UniqueIdentifier>{3a2c8c99-c5ad-4050-92e5-d870f594e3a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\6.5-牛客练习赛154">
+      <UniqueIdentifier>{65d4e422-b9e4-4011-953a-15415e026a95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\6.7-牛客周赛 Round 147">
+      <UniqueIdentifier>{6f347aaf-5267-4a58-92fc-a1a3d693f637}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客寒假训练营">
+      <UniqueIdentifier>{c6e405a5-da93-477b-8f17-42b09156f0c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客寒假训练营\2026牛客寒假算法基础集训营1">
+      <UniqueIdentifier>{48bc3d40-d3cb-450d-9ece-cf3902b2b59b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客寒假训练营\2026牛客寒假算法基础集训营2">
+      <UniqueIdentifier>{63040700-d3a6-4006-b52c-02145047d0d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客寒假训练营\2026牛客寒假算法基础集训营3">
+      <UniqueIdentifier>{e0dbd80f-aae3-42c6-bb41-4ba95ec71963}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客寒假训练营\2026牛客寒假算法基础集训营4">
+      <UniqueIdentifier>{ae5d8b0d-eae3-4c34-8de7-d798636b5871}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客寒假训练营\2026牛客寒假算法基础集训营5">
+      <UniqueIdentifier>{5e4c4fd9-5422-4939-8e16-0c088d07bedc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客寒假训练营\2026牛客寒假算法基础集训营6">
+      <UniqueIdentifier>{29c23831-7bb3-4018-ac23-31e55f9aa81c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\atcoder比赛">
+      <UniqueIdentifier>{872b5cd8-dfc8-4259-8284-98238378364d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\atcoder比赛\6.13-CodeQUEEN 2026 -qual- %28AtCoder Beginner Contest 462%29">
+      <UniqueIdentifier>{3f3f4697-1ab7-42ba-a046-4610f71da59d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\6.14-牛客周赛 Round 148">
+      <UniqueIdentifier>{ded836cb-ff00-4edb-8c9b-f5756e5f088c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\六月\6.15">
+      <UniqueIdentifier>{71240a34-9acc-4d69-9190-ae05e457154e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="每日训练\六月\6.17">
+      <UniqueIdentifier>{be641066-bfa7-462f-b6f5-32b382993cd5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\cf比赛\6.18-Order Capital Round 2 %28Codeforces Round 1104, Div. 1 + Div. 2%29">
+      <UniqueIdentifier>{2b4cd5b9-f3dd-494b-bca2-c10fe7413a60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\第二届布莱德曼杯">
+      <UniqueIdentifier>{68b09b07-3c37-4599-93bd-bbea6aa86114}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\cf比赛\Codeforces Round 1106 %28Div. 2%29">
+      <UniqueIdentifier>{9dd98448-00f6-4930-82cc-fe03b5e674af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\cf比赛\Codeforces Round 1105 %28Div. 2%29">
+      <UniqueIdentifier>{c319f289-31ba-4db8-aefa-9c9f84be1330}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\洛谷比赛\【LGR-288-Div.2】洛谷 7 月月赛 I &amp; lnOI Round 1">
+      <UniqueIdentifier>{f94f3b13-7229-46f1-9215-be263f1bfd5b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\牛客周赛 Round 152">
+      <UniqueIdentifier>{a122dfbf-2a18-4c8c-ad85-7bb0495ac0fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="牛客暑期多校">
+      <UniqueIdentifier>{446d632c-4fe8-454a-952c-0a7c9309744d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="牛客暑期多校\2026牛客暑期多校训练营1">
+      <UniqueIdentifier>{cbe7d008-34b1-40dd-a53d-3ebf3d8c8e8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\cf比赛\Codeforces Round 1108 %28Div. 2%29">
+      <UniqueIdentifier>{be823165-eadd-4c3e-bc25-f916213bfe3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="牛客暑期多校\2026牛客暑期多校训练营2">
+      <UniqueIdentifier>{89788c5b-e6ce-494e-9b11-b58097649262}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="牛客暑期多校\2026牛客暑期多校训练营3">
+      <UniqueIdentifier>{9a3db931-b4c1-4972-840a-2c776861296d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\cf比赛\Codeforces Round 1111 %28Div. 2%29">
+      <UniqueIdentifier>{01ce2c0d-cc7b-4393-a125-6a79d66386d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="比赛\牛客周赛\7.26-牛客周赛 Round 154">
+      <UniqueIdentifier>{3f6028ca-f8e7-401f-8d8e-9b00119d52aa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="牛客暑期多校\2026牛客暑期多校训练营5">
+      <UniqueIdentifier>{050aca82-d4f9-48a3-8b96-bb1a0fc2fc93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="牛客暑期多校\2026牛客暑期多校训练营6">
+      <UniqueIdentifier>{ff51e8e6-835a-4167-a582-64e7fb6d7878}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="牛客暑期多校\2026牛客暑期多校训练营7">
+      <UniqueIdentifier>{38bb39f9-ce53-4928-955f-8ddfa5c70193}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="26暑期集训">
+      <UniqueIdentifier>{fc730547-8702-4606-ba9a-d86474918604}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="26暑期集训\8.11">
+      <UniqueIdentifier>{7d8d5818-40a0-4bc3-9a89-e27fa910aed3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="26暑期集训\8.11\Codeforces Round 1113 %28Div. 2%29">
+      <UniqueIdentifier>{ab25620c-3391-449f-9bfc-5a3663f65fd1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="26暑期集训\8.12">
+      <UniqueIdentifier>{e932cb11-d7bc-4da8-8c25-98353a0dfab0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="26暑期集训\8.12\Codeforces Round 1112 %28Div. 2%29">
+      <UniqueIdentifier>{82157040-dd14-4eb6-a97e-f7b6d78c2791}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="牛客暑期多校\2026牛客暑期多校训练营8">
+      <UniqueIdentifier>{62edbb34-7574-4b6d-b031-a6140044e88d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="26暑期集训\8.13">
+      <UniqueIdentifier>{830e6c7b-b8e5-4fbc-a4e2-2d0d57c95614}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="26暑期集训\8.13\Codeforces Round 1112 %28Div. 2%29">
+      <UniqueIdentifier>{0bb9dc2e-5555-4186-99d2-d437f02c89d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="26暑期集训\8.14">
+      <UniqueIdentifier>{de6d88cd-e593-4f49-9128-b2ad20fd6a27}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="牛客暑期多校\2026牛客暑期多校训练营9">
+      <UniqueIdentifier>{c8e6b5c7-b905-4ea3-b726-9ca6c4ec047a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="26暑期集训\8.15">
+      <UniqueIdentifier>{c22a1283-3584-4169-88ff-cc73d011fb51}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="26暑期集训\8.15\Codeforces Round 1115 %28Div. 2%29">
+      <UniqueIdentifier>{ae606650-4f41-4d7e-b4c5-19e7cec1374c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="12.18 E1. Prime Gaming (Easy Version).cpp">
+      <Filter>cf每日一题\2025</Filter>
+    </ClCompile>
+    <ClCompile Include="12.20 C. XOR-factorization.cpp">
+      <Filter>cf每日一题\2025</Filter>
+    </ClCompile>
+    <ClCompile Include="12.17 H. The Third Letter.cpp">
+      <Filter>cf每日一题\2025</Filter>
+    </ClCompile>
+    <ClCompile Include="12.22 P9242 [蓝桥杯 2023 省 B] 接龙数列.cpp">
+      <Filter>cf每日一题\2025</Filter>
+    </ClCompile>
+    <ClCompile Include="4.8 01字典树.cpp">
+      <Filter>cf每日一题\2022</Filter>
+    </ClCompile>
+    <ClCompile Include="4.11 上界数组求最长前缀.cpp">
+      <Filter>cf每日一题\2022</Filter>
+    </ClCompile>
+    <ClCompile Include="12.23 E. Making Anti-Palindromes.cpp">
+      <Filter>cf每日一题\2025</Filter>
+    </ClCompile>
+    <ClCompile Include="12.24 D. Colored Balls.cpp">
+      <Filter>cf每日一题\2025</Filter>
+    </ClCompile>
+    <ClCompile Include="12.29 B. Add 0 or K.cpp">
+      <Filter>cf每日一题\2025</Filter>
+    </ClCompile>
+    <ClCompile Include="12.30 P10031 「Cfz Round 3」Xor with Gcd.cpp">
+      <Filter>cf每日一题\2025</Filter>
+    </ClCompile>
+    <ClCompile Include="Carry The Bit.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Get The Number.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Sudoku.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="A 签到题.cpp">
+      <Filter>比赛\牛客周赛\1.23-牛客练习赛148</Filter>
+    </ClCompile>
+    <ClCompile Include="B Bob的蛋糕店.cpp">
+      <Filter>比赛\牛客周赛\1.23-牛客练习赛148</Filter>
+    </ClCompile>
+    <ClCompile Include="C 修复排列.cpp">
+      <Filter>比赛\牛客周赛\1.23-牛客练习赛148</Filter>
+    </ClCompile>
+    <ClCompile Include="E 小R的min.cpp">
+      <Filter>比赛\牛客周赛\1.23-牛客练习赛148</Filter>
+    </ClCompile>
+    <ClCompile Include="D 图G.cpp">
+      <Filter>比赛\牛客周赛\1.23-牛客练习赛148</Filter>
+    </ClCompile>
+    <ClCompile Include="A-小红的双层夹心.cpp">
+      <Filter>比赛\牛客周赛\1.25-牛客周赛 Round 128</Filter>
+    </ClCompile>
+    <ClCompile Include="B-小红的马卡龙定位.cpp">
+      <Filter>比赛\牛客周赛\1.25-牛客周赛 Round 128</Filter>
+    </ClCompile>
+    <ClCompile Include="C-小红的奶油蛋糕工坊.cpp">
+      <Filter>比赛\牛客周赛\1.25-牛客周赛 Round 128</Filter>
+    </ClCompile>
+    <ClCompile Include="D-小红的奇数奶油球.cpp">
+      <Filter>比赛\牛客周赛\1.25-牛客周赛 Round 128</Filter>
+    </ClCompile>
+    <ClCompile Include="E-小红的提拉米苏配方（easy）.cpp">
+      <Filter>比赛\牛客周赛\1.25-牛客周赛 Round 128</Filter>
+    </ClCompile>
+    <ClCompile Include="A-模糊匹配.cpp">
+      <Filter>比赛\牛客周赛\1.30-牛客小白月赛128</Filter>
+    </ClCompile>
+    <ClCompile Include="B-只留专一数.cpp">
+      <Filter>比赛\牛客周赛\1.30-牛客小白月赛128</Filter>
+    </ClCompile>
+    <ClCompile Include="C-左右左右左左右，左右左左右.cpp">
+      <Filter>比赛\牛客周赛\1.30-牛客小白月赛128</Filter>
+    </ClCompile>
+    <ClCompile Include="D-进退的艺术.cpp">
+      <Filter>比赛\牛客周赛\1.30-牛客小白月赛128</Filter>
+    </ClCompile>
+    <ClCompile Include="F-徽章计数.cpp">
+      <Filter>比赛\牛客周赛\1.30-牛客小白月赛128</Filter>
+    </ClCompile>
+    <ClCompile Include="A-A+B Problem.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营1</Filter>
+    </ClCompile>
+    <ClCompile Include="C-Array Covering.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营1</Filter>
+    </ClCompile>
+    <ClCompile Include="L-Need Zero.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营1</Filter>
+    </ClCompile>
+    <ClCompile Include="K-Constructive.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营1</Filter>
+    </ClCompile>
+    <ClCompile Include="E-Block Game.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营1</Filter>
+    </ClCompile>
+    <ClCompile Include="B-Card Game.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营1</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Digital Folding.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营1</Filter>
+    </ClCompile>
+    <ClCompile Include="H-Blackboard.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营1</Filter>
+    </ClCompile>
+    <ClCompile Include="D-Sequence Coloring.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营1</Filter>
+    </ClCompile>
+    <ClCompile Include="A-比赛安排（PDF题面存放于本题）.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营2</Filter>
+    </ClCompile>
+    <ClCompile Include="B-NCPC.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营2</Filter>
+    </ClCompile>
+    <ClCompile Include="I-01回文.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营2</Filter>
+    </ClCompile>
+    <ClCompile Include="F-xyn!.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营2</Filter>
+    </ClCompile>
+    <ClCompile Include="H-权值计算.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营2</Filter>
+    </ClCompile>
+    <ClCompile Include="E-01矩阵.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营2</Filter>
+    </ClCompile>
+    <ClCompile Include="A-宙天.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营3</Filter>
+    </ClCompile>
+    <ClCompile Include="B-Random.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营3</Filter>
+    </ClCompile>
+    <ClCompile Include="C-Inverted World.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营3</Filter>
+    </ClCompile>
+    <ClCompile Include="F-Energy Synergy Matrix.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营3</Filter>
+    </ClCompile>
+    <ClCompile Include="G-スピカの天秤.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营3</Filter>
+    </ClCompile>
+    <ClCompile Include="H-Tic Tac DREAMIN’.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营3</Filter>
+    </ClCompile>
+    <ClCompile Include="J-Branch of Faith.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营3</Filter>
+    </ClCompile>
+    <ClCompile Include="A-红美铃的访客登记.cpp">
+      <Filter>比赛\牛客周赛\2.8-牛客周赛 Round 130</Filter>
+    </ClCompile>
+    <ClCompile Include="B-爱丽丝的魔力零件分类.cpp">
+      <Filter>比赛\牛客周赛\2.8-牛客周赛 Round 130</Filter>
+    </ClCompile>
+    <ClCompile Include="C-博丽大结界的稳定轴心.cpp">
+      <Filter>比赛\牛客周赛\2.8-牛客周赛 Round 130</Filter>
+    </ClCompile>
+    <ClCompile Include="D-魔法人偶的十进制校准.cpp">
+      <Filter>比赛\牛客周赛\2.8-牛客周赛 Round 130</Filter>
+    </ClCompile>
+    <ClCompile Include="E-爱丽丝的人偶圆舞曲.cpp">
+      <Filter>比赛\牛客周赛\2.8-牛客周赛 Round 130</Filter>
+    </ClCompile>
+    <ClCompile Include="A-本场比赛灵感来源于树状数组出题组.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营4</Filter>
+    </ClCompile>
+    <ClCompile Include="B-构造部落.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营4</Filter>
+    </ClCompile>
+    <ClCompile Include="I-初华的扭蛋机.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营4</Filter>
+    </ClCompile>
+    <ClCompile Include="C-墨提斯的排列.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营4</Filter>
+    </ClCompile>
+    <ClCompile Include="H-时不时使使用玉米加农炮掩饰害羞的邻座艾莉同学.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营4</Filter>
+    </ClCompile>
+    <ClCompile Include="G-真白的幻觉.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营4</Filter>
+    </ClCompile>
+    <ClCompile Include="B-智乃的瓷砖.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营5</Filter>
+    </ClCompile>
+    <ClCompile Include="D-智乃的果子.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营5</Filter>
+    </ClCompile>
+    <ClCompile Include="F-智乃的算法竞赛群友.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营5</Filter>
+    </ClCompile>
+    <ClCompile Include="G-智乃的箭头魔术.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营5</Filter>
+    </ClCompile>
+    <ClCompile Include="J-智乃的幻方.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营5</Filter>
+    </ClCompile>
+    <ClCompile Include="A-小L的三角尺.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营6</Filter>
+    </ClCompile>
+    <ClCompile Include="B-小L的彩球.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营6</Filter>
+    </ClCompile>
+    <ClCompile Include="D-小L的扩展.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营6</Filter>
+    </ClCompile>
+    <ClCompile Include="G-小L的散步.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营6</Filter>
+    </ClCompile>
+    <ClCompile Include="H-小L的数组.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营6</Filter>
+    </ClCompile>
+    <ClCompile Include="K-小L的游戏1.cpp">
+      <Filter>比赛\牛客寒假训练营\2026牛客寒假算法基础集训营6</Filter>
+    </ClCompile>
+    <ClCompile Include="B.cpp">
+      <Filter>头文件\天梯赛选拔赛</Filter>
+    </ClCompile>
+    <ClCompile Include="A.cpp">
+      <Filter>头文件\天梯赛选拔赛</Filter>
+    </ClCompile>
+    <ClCompile Include="C.cpp">
+      <Filter>头文件\天梯赛选拔赛</Filter>
+    </ClCompile>
+    <ClCompile Include="A-Add Three.cpp">
+      <Filter>比赛\牛客周赛\3.15-牛客周赛 Round 135</Filter>
+    </ClCompile>
+    <ClCompile Include="B-Maximize The Count.cpp">
+      <Filter>比赛\牛客周赛\3.15-牛客周赛 Round 135</Filter>
+    </ClCompile>
+    <ClCompile Include="C-Permutation Swapping.cpp">
+      <Filter>比赛\牛客周赛\3.15-牛客周赛 Round 135</Filter>
+    </ClCompile>
+    <ClCompile Include="D-Two Options.cpp">
+      <Filter>比赛\牛客周赛\3.15-牛客周赛 Round 135</Filter>
+    </ClCompile>
+    <ClCompile Include="F-Alone.cpp">
+      <Filter>比赛\牛客周赛\3.15-牛客周赛 Round 135</Filter>
+    </ClCompile>
+    <ClCompile Include="1.18 3806. 增加操作后最大按位与的结果.cpp">
+      <Filter>cf每日一题\2026\1月</Filter>
+    </ClCompile>
+    <ClCompile Include="1.19 B. Make Three Regions.cpp">
+      <Filter>cf每日一题\2026\1月</Filter>
+    </ClCompile>
+    <ClCompile Include="1.20 E - Minimum OR Path.cpp">
+      <Filter>cf每日一题\2026\1月</Filter>
+    </ClCompile>
+    <ClCompile Include="1.21 C. Report.cpp">
+      <Filter>cf每日一题\2026\1月</Filter>
+    </ClCompile>
+    <ClCompile Include="1.22 D. Weight the Tree.cpp">
+      <Filter>cf每日一题\2026\1月</Filter>
+    </ClCompile>
+    <ClCompile Include="1.23 B. Prefix Max.cpp">
+      <Filter>cf每日一题\2026\1月</Filter>
+    </ClCompile>
+    <ClCompile Include="1.26 B. SUMdamental Decomposition.cpp">
+      <Filter>cf每日一题\2026\1月</Filter>
+    </ClCompile>
+    <ClCompile Include="1.27 C. Alya and Permutation.cpp">
+      <Filter>cf每日一题\2026\1月</Filter>
+    </ClCompile>
+    <ClCompile Include="1.29 E. Anisphia Wynn Palettia and Good Permutations.cpp">
+      <Filter>cf每日一题\2026\1月</Filter>
+    </ClCompile>
+    <ClCompile Include="2.3 1851. 包含每个查询的最小区间.cpp">
+      <Filter>cf每日一题\2026\2月</Filter>
+    </ClCompile>
+    <ClCompile Include="2.3 P8773 [蓝桥杯 2022 省 A] 选数异或.cpp">
+      <Filter>cf每日一题\2026\2月</Filter>
+    </ClCompile>
+    <ClCompile Include="2.24 C. Absolute Zero.cpp">
+      <Filter>cf每日一题\2026\2月</Filter>
+    </ClCompile>
+    <ClCompile Include="2.25 C. Serval and The Formula.cpp">
+      <Filter>cf每日一题\2026\2月</Filter>
+    </ClCompile>
+    <ClCompile Include="2.26 D. Catshock.cpp">
+      <Filter>cf每日一题\2026\2月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.2 A. Qingshan Loves Strings 2.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.5 E. No Palindromes.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.9 B. Make It Permutation.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.10 C. Parity Shuffle Sorting.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.11 E. Lost Soul.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.12 D. Absolute Beauty.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.13 G. Running in Pairs.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.16 B. A BIT of a Construction.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.17 C. Penchick and BBQ Buns.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.18 E. Rudolf and k Bridges.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.19 F. Valuable Cards.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="A-人品大爆发.cpp">
+      <Filter>比赛\牛客周赛\3.20-牛客小白月赛130</Filter>
+    </ClCompile>
+    <ClCompile Include="B-魔法扑克牌.cpp">
+      <Filter>比赛\牛客周赛\3.20-牛客小白月赛130</Filter>
+    </ClCompile>
+    <ClCompile Include="C-猴子选大王.cpp">
+      <Filter>比赛\牛客周赛\3.20-牛客小白月赛130</Filter>
+    </ClCompile>
+    <ClCompile Include="A：2026.cpp">
+      <Filter>比赛\牛客周赛\3.21-蓝桥杯多校模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="B：子序列.cpp">
+      <Filter>比赛\牛客周赛\3.21-蓝桥杯多校模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="C：天气之子.cpp">
+      <Filter>比赛\牛客周赛\3.21-蓝桥杯多校模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="D：自动驾驶.cpp">
+      <Filter>比赛\牛客周赛\3.21-蓝桥杯多校模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="E：体育课.cpp">
+      <Filter>比赛\牛客周赛\3.21-蓝桥杯多校模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="G：字符串--×.cpp">
+      <Filter>比赛\牛客周赛\3.21-蓝桥杯多校模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="F：手套.cpp">
+      <Filter>比赛\牛客周赛\3.21-蓝桥杯多校模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="H：数列操作--×.cpp">
+      <Filter>比赛\牛客周赛\3.21-蓝桥杯多校模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="3.23 C. Asuna and the Mosquitoes.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.24 C. Divisor Chain.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.25 F. Pizza Delivery.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="3.26 C. Binary Wine.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="A. Sieve of Erato67henes.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1080 %28Div. 3%29</Filter>
+    </ClCompile>
+    <ClCompile Include="B. Heapify 1.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1080 %28Div. 3%29</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Dice Roll Sequence.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1080 %28Div. 3%29</Filter>
+    </ClCompile>
+    <ClCompile Include="A-奇偶争锋.cpp">
+      <Filter>比赛\牛客周赛\3.27-牛客练习赛150</Filter>
+    </ClCompile>
+    <ClCompile Include="B-数论迷城.cpp">
+      <Filter>比赛\牛客周赛\3.27-牛客练习赛150</Filter>
+    </ClCompile>
+    <ClCompile Include="C-乘鲨破浪.cpp">
+      <Filter>比赛\牛客周赛\3.27-牛客练习赛150</Filter>
+    </ClCompile>
+    <ClCompile Include="A-消消乐乐.cpp">
+      <Filter>比赛\牛客周赛\3.29-“⌬杯”蓝桥杯大赛省赛模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="B-矩阵染色.cpp">
+      <Filter>比赛\牛客周赛\3.29-“⌬杯”蓝桥杯大赛省赛模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="C-数字滚轮.cpp">
+      <Filter>比赛\牛客周赛\3.29-“⌬杯”蓝桥杯大赛省赛模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="D-卡牌合并.cpp">
+      <Filter>比赛\牛客周赛\3.29-“⌬杯”蓝桥杯大赛省赛模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="E-擂台轮转.cpp">
+      <Filter>比赛\牛客周赛\3.29-“⌬杯”蓝桥杯大赛省赛模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="F-好段计数.cpp">
+      <Filter>比赛\牛客周赛\3.29-“⌬杯”蓝桥杯大赛省赛模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="H-双机器人.cpp">
+      <Filter>比赛\牛客周赛\3.29-“⌬杯”蓝桥杯大赛省赛模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="G-路径前缀.cpp">
+      <Filter>比赛\牛客周赛\3.29-“⌬杯”蓝桥杯大赛省赛模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="A-小苯的时钟显示.cpp">
+      <Filter>比赛\牛客周赛\3.29-牛客周赛 Round 137</Filter>
+    </ClCompile>
+    <ClCompile Include="B-小苯的输入法.cpp">
+      <Filter>比赛\牛客周赛\3.29-牛客周赛 Round 137</Filter>
+    </ClCompile>
+    <ClCompile Include="C-小苯的观景路线.cpp">
+      <Filter>比赛\牛客周赛\3.29-牛客周赛 Round 137</Filter>
+    </ClCompile>
+    <ClCompile Include="D-小苯的序列涂色.cpp">
+      <Filter>比赛\牛客周赛\3.29-牛客周赛 Round 137</Filter>
+    </ClCompile>
+    <ClCompile Include="E-小苯的凝聚区间.cpp">
+      <Filter>比赛\牛客周赛\3.29-牛客周赛 Round 137</Filter>
+    </ClCompile>
+    <ClCompile Include="3.30 C. Differential Sorting.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="A. A Simple Sequence.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1089 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="B. Simply Sitting on Chairs.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1089 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="3.31 C. Non-Descending Arrays.cpp">
+      <Filter>cf每日一题\2026\3月</Filter>
+    </ClCompile>
+    <ClCompile Include="1-P2772 寻找平面上的极大点.cpp">
+      <Filter>洛谷 2023 官方题单（1~4 月）\【LGR-128】梦熊信奥联盟 1 月普及组月赛</Filter>
+    </ClCompile>
+    <ClCompile Include="2-P8938 [DTOI 2023] A. 小狗哥哥.cpp">
+      <Filter>洛谷 2023 官方题单（1~4 月）\【LGR-128】梦熊信奥联盟 1 月普及组月赛</Filter>
+    </ClCompile>
+    <ClCompile Include="3-P8939 [DTOI 2023] B. 去年 11 月卵梦蕾简易钨丝.cpp">
+      <Filter>洛谷 2023 官方题单（1~4 月）\【LGR-128】梦熊信奥联盟 1 月普及组月赛</Filter>
+    </ClCompile>
+    <ClCompile Include="4-P8940 [DTOI 2023] C. 不见故人.cpp">
+      <Filter>洛谷 2023 官方题单（1~4 月）\【LGR-128】梦熊信奥联盟 1 月普及组月赛</Filter>
+    </ClCompile>
+    <ClCompile Include="5-P8941 [DTOI 2023] D. Goodbye 2022.cpp">
+      <Filter>洛谷 2023 官方题单（1~4 月）\【LGR-128】梦熊信奥联盟 1 月普及组月赛</Filter>
+    </ClCompile>
+    <ClCompile Include="1-P1095 [NOIP 2007 普及组] 守望者的逃离.cpp">
+      <Filter>洛谷动态规划训练\0x1 暴力dp</Filter>
+    </ClCompile>
+    <ClCompile Include="2-P1077 [NOIP 2012 普及组] 摆花.cpp">
+      <Filter>洛谷动态规划训练\0x1 暴力dp</Filter>
+    </ClCompile>
+    <ClCompile Include="P8964 梦幻  Reopening of Dream.cpp">
+      <Filter>洛谷 2023 官方题单（1~4 月）\【LGR-129】洛谷 1 月月赛 &amp;「Immortal°」Round 1 Div.2</Filter>
+    </ClCompile>
+    <ClCompile Include="P8965 坠梦  Falling into Dream.cpp">
+      <Filter>洛谷 2023 官方题单（1~4 月）\【LGR-129】洛谷 1 月月赛 &amp;「Immortal°」Round 1 Div.2</Filter>
+    </ClCompile>
+    <ClCompile Include="3-P3842 [TJOI2007] 线段.cpp">
+      <Filter>洛谷动态规划训练\0x1 暴力dp</Filter>
+    </ClCompile>
+    <ClCompile Include="4-P1541 [NOIP 2010 提高组] 乌龟棋.cpp">
+      <Filter>洛谷动态规划训练\0x1 暴力dp</Filter>
+    </ClCompile>
+    <ClCompile Include="5-P4059 [Code+#1] 找爸爸.cpp">
+      <Filter>洛谷动态规划训练\0x1 暴力dp</Filter>
+    </ClCompile>
+    <ClCompile Include="1-P2016 [SEERC 2000] 战略游戏.cpp">
+      <Filter>洛谷动态规划训练\0x2 树形dp</Filter>
+    </ClCompile>
+    <ClCompile Include="P1113 [USACO02FEB] 杂务.cpp">
+      <Filter>洛谷图论</Filter>
+    </ClCompile>
+    <ClCompile Include="2-P1273 [CHCI 2002 Final Exam #2] 有线电视网.cpp">
+      <Filter>洛谷动态规划训练\0x2 树形dp</Filter>
+    </ClCompile>
+    <ClCompile Include="3-P5018 [NOIP 2018 普及组] 对称二叉树.cpp">
+      <Filter>洛谷动态规划训练\0x2 树形dp</Filter>
+    </ClCompile>
+    <ClCompile Include="4-P1272 [USACO02FEB] 重建道路.cpp">
+      <Filter>洛谷动态规划训练\0x2 树形dp</Filter>
+    </ClCompile>
+    <ClCompile Include="6-P1941 [NOIP 2014 提高组] 飞扬的小鸟.cpp">
+      <Filter>洛谷动态规划训练\0x1 暴力dp</Filter>
+    </ClCompile>
+    <ClCompile Include="A-小苯的转盘游戏.cpp">
+      <Filter>比赛\牛客周赛\4.5-牛客周赛 Round 138</Filter>
+    </ClCompile>
+    <ClCompile Include="B-小苯的最大异或.cpp">
+      <Filter>比赛\牛客周赛\4.5-牛客周赛 Round 138</Filter>
+    </ClCompile>
+    <ClCompile Include="C-小苯的数位排序.cpp">
+      <Filter>比赛\牛客周赛\4.5-牛客周赛 Round 138</Filter>
+    </ClCompile>
+    <ClCompile Include="D-小苯的路径计数.cpp">
+      <Filter>比赛\牛客周赛\4.5-牛客周赛 Round 138</Filter>
+    </ClCompile>
+    <ClCompile Include="E-小苯的数字染色.cpp">
+      <Filter>比赛\牛客周赛\4.5-牛客周赛 Round 138</Filter>
+    </ClCompile>
+    <ClCompile Include="F-小苯的对称序列.cpp">
+      <Filter>比赛\牛客周赛\4.5-牛客周赛 Round 138</Filter>
+    </ClCompile>
+    <ClCompile Include="P1346 [CHCI 2002 Regional Competition Juniors] 电车.cpp">
+      <Filter>洛谷图论</Filter>
+    </ClCompile>
+    <ClCompile Include="P1339 [USACO09OCT] Heat Wave G.cpp">
+      <Filter>洛谷图论</Filter>
+    </ClCompile>
+    <ClCompile Include="7-P3146 [USACO16OPEN] 248 G.cpp">
+      <Filter>洛谷动态规划训练\0x1 暴力dp</Filter>
+    </ClCompile>
+    <ClCompile Include="P1038 [NOIP 2003 提高组] 神经网络.cpp">
+      <Filter>洛谷图论</Filter>
+    </ClCompile>
+    <ClCompile Include="P3478 [POI 2008] STA-Station.cpp">
+      <Filter>洛谷图论</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-001 紧急救援.cpp">
+      <Filter>天梯赛训练集\L2\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-002 链表去重.cpp">
+      <Filter>天梯赛训练集\L2\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-003 月饼.cpp">
+      <Filter>天梯赛训练集\L2\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-004 这是二叉搜索树吗？.cpp">
+      <Filter>天梯赛训练集\L2\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-005 集合相似度.cpp">
+      <Filter>天梯赛训练集\L2\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-006 树的遍历.cpp">
+      <Filter>天梯赛训练集\L2\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-007 家庭房产.cpp">
+      <Filter>天梯赛训练集\L2\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-002 打印沙漏.cpp">
+      <Filter>天梯赛训练集\L1\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-003 个位数统计.cpp">
+      <Filter>天梯赛训练集\L1\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-004 计算摄氏温度.cpp">
+      <Filter>天梯赛训练集\L1\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-005 考试座位号.cpp">
+      <Filter>天梯赛训练集\L1\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-006 连续因子.cpp">
+      <Filter>天梯赛训练集\L1\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-007 念数字.cpp">
+      <Filter>天梯赛训练集\L1\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-008 求整数段和.cpp">
+      <Filter>天梯赛训练集\L1\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-101 别再来这么多猫娘了.cpp">
+      <Filter>天梯赛训练集\L1\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-102 兰州牛肉面.cpp">
+      <Filter>天梯赛训练集\L1\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-008 最长对称子串.cpp">
+      <Filter>天梯赛训练集\L2\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-009 抢红包.cpp">
+      <Filter>天梯赛训练集\L2\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-001 凑零钱.cpp">
+      <Filter>天梯赛训练集\L3\4.8</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-009 N个数求和.cpp">
+      <Filter>天梯赛训练集\L1\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-010 比较大小.cpp">
+      <Filter>天梯赛训练集\L1\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-011 A-B.cpp">
+      <Filter>天梯赛训练集\L1\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-010 排座位.cpp">
+      <Filter>天梯赛训练集\L2\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-011 玩转二叉树.cpp">
+      <Filter>天梯赛训练集\L2\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-012 关于堆的判断.cpp">
+      <Filter>天梯赛训练集\L2\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-013 红色警报.cpp">
+      <Filter>天梯赛训练集\L2\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-012 计算指数.cpp">
+      <Filter>天梯赛训练集\L1\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-014 列车调度.cpp">
+      <Filter>天梯赛训练集\L2\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-002 特殊堆栈.cpp">
+      <Filter>天梯赛训练集\L3\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-003 社交集群.cpp">
+      <Filter>天梯赛训练集\L3\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-015 互评成绩.cpp">
+      <Filter>天梯赛训练集\L2\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-016 愿天下有情人都是失散多年的兄妹.cpp">
+      <Filter>天梯赛训练集\L2\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-017 人以群分.cpp">
+      <Filter>天梯赛训练集\L2\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-013 计算阶乘和.cpp">
+      <Filter>天梯赛训练集\L1\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-014 简单题.cpp">
+      <Filter>天梯赛训练集\L1\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-015 跟奥巴马一起画方块.cpp">
+      <Filter>天梯赛训练集\L1\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-018 多项式A除以B.cpp">
+      <Filter>天梯赛训练集\L2\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-019 悄悄关注.cpp">
+      <Filter>天梯赛训练集\L2\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-020 功夫传人.cpp">
+      <Filter>天梯赛训练集\L2\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-004 肿瘤诊断.cpp">
+      <Filter>天梯赛训练集\L3\4.9</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-021 点赞狂魔.cpp">
+      <Filter>天梯赛训练集\L2\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-022 重排链表.cpp">
+      <Filter>天梯赛训练集\L2\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-023 图着色问题.cpp">
+      <Filter>天梯赛训练集\L2\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-024 部落.cpp">
+      <Filter>天梯赛训练集\L2\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-025 分而治之.cpp">
+      <Filter>天梯赛训练集\L2\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-005 垃圾箱分布.cpp">
+      <Filter>天梯赛训练集\L3\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-006 迎风一刀斩.cpp">
+      <Filter>天梯赛训练集\L3\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="4.10-P2564 [SCOI2009] 生日礼物.cpp">
+      <Filter>洛谷刷题练\绿题练-普及 + / 提高</Filter>
+    </ClCompile>
+    <ClCompile Include="4.10-P1007 独木桥.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-016 查验身份证.cpp">
+      <Filter>天梯赛训练集\L1\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-017 到底有多二.cpp">
+      <Filter>天梯赛训练集\L1\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-007 天梯地图.cpp">
+      <Filter>天梯赛训练集\L3\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-008 喊山.cpp">
+      <Filter>天梯赛训练集\L3\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-010 是否完全二叉搜索树.cpp">
+      <Filter>天梯赛训练集\L3\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-018 大笨钟.cpp">
+      <Filter>天梯赛训练集\L1\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-019 谁先倒.cpp">
+      <Filter>天梯赛训练集\L1\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-026 小字辈.cpp">
+      <Filter>天梯赛训练集\L2\4.10</Filter>
+    </ClCompile>
+    <ClCompile Include="4.11-P1016 [NOIP 1999 普及组 提高组] 旅行家的预算.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="A-小红的7.cpp">
+      <Filter>比赛\牛客周赛\4.10-牛客小白月赛131</Filter>
+    </ClCompile>
+    <ClCompile Include="B-小红的回文串.cpp">
+      <Filter>比赛\牛客周赛\4.10-牛客小白月赛131</Filter>
+    </ClCompile>
+    <ClCompile Include="C-小红的gcd位运算构造.cpp">
+      <Filter>比赛\牛客周赛\4.10-牛客小白月赛131</Filter>
+    </ClCompile>
+    <ClCompile Include="D-i在西元前.cpp">
+      <Filter>比赛\牛客周赛\4.10-牛客小白月赛131</Filter>
+    </ClCompile>
+    <ClCompile Include="E-小红打游戏.cpp">
+      <Filter>比赛\牛客周赛\4.10-牛客小白月赛131</Filter>
+    </ClCompile>
+    <ClCompile Include="F-小红的等比数列.cpp">
+      <Filter>比赛\牛客周赛\4.10-牛客小白月赛131</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-020  帅到没朋友.cpp">
+      <Filter>天梯赛训练集\L1\4.11</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-021 重要的话说三遍.cpp">
+      <Filter>天梯赛训练集\L1\4.11</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-022 奇偶分家.cpp">
+      <Filter>天梯赛训练集\L1\4.11</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-027 名人堂与代金券.cpp">
+      <Filter>天梯赛训练集\L2\4.11</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-028 秀恩爱分得快.cpp">
+      <Filter>天梯赛训练集\L2\4.11</Filter>
+    </ClCompile>
+    <ClCompile Include="4.12-P1022 [NOIP 2000 普及组] 计算器的改良.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-023 输出GPLT.cpp">
+      <Filter>天梯赛训练集\L1\4.12</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-024 后天.cpp">
+      <Filter>天梯赛训练集\L1\4.12</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-029 特立独行的幸福.cpp">
+      <Filter>天梯赛训练集\L2\4.12</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-030 冰岛人.cpp">
+      <Filter>天梯赛训练集\L2\4.12</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-031 深入虎穴.cpp">
+      <Filter>天梯赛训练集\L2\4.12</Filter>
+    </ClCompile>
+    <ClCompile Include="L1-025 正整数A+B.cpp">
+      <Filter>天梯赛训练集\L1\4.12</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-011 直捣黄龙.cpp">
+      <Filter>天梯赛训练集\L3\4.12</Filter>
+    </ClCompile>
+    <ClCompile Include="A-小红的red.cpp">
+      <Filter>比赛\牛客周赛\4.12-牛客周赛 Round 139</Filter>
+    </ClCompile>
+    <ClCompile Include="B-小红的矩阵构造.cpp">
+      <Filter>比赛\牛客周赛\4.12-牛客周赛 Round 139</Filter>
+    </ClCompile>
+    <ClCompile Include="C-小红的数据结构.cpp">
+      <Filter>比赛\牛客周赛\4.12-牛客周赛 Round 139</Filter>
+    </ClCompile>
+    <ClCompile Include="D-小红的部分相同字符串.cpp">
+      <Filter>比赛\牛客周赛\4.12-牛客周赛 Round 139</Filter>
+    </ClCompile>
+    <ClCompile Include="E-小红的树权值.cpp">
+      <Filter>比赛\牛客周赛\4.12-牛客周赛 Round 139</Filter>
+    </ClCompile>
+    <ClCompile Include="F-小红的部分不同字符串.cpp">
+      <Filter>比赛\牛客周赛\4.12-牛客周赛 Round 139</Filter>
+    </ClCompile>
+    <ClCompile Include="4.13-P1023 [NOIP 2000 普及组] 税收与补贴问题.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="4.13-P1008 [NOIP 1998 普及组] 三连击.cpp">
+      <Filter>洛谷刷题练\橙题练-普及 -</Filter>
+    </ClCompile>
+    <ClCompile Include="4.13-P1006 [NOIP 2008 提高组] 传纸条.cpp">
+      <Filter>洛谷刷题练\绿题练-普及 + / 提高</Filter>
+    </ClCompile>
+    <ClCompile Include="4.13-P1434 [SHOI2002] 滑雪.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="4.13-P1233 [ICPC 2001 Taejon R] 木棍加工.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-032 彩虹瓶.cpp">
+      <Filter>天梯赛训练集\L2\4.13</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-033 简单计算器.cpp">
+      <Filter>天梯赛训练集\L2\4.13</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-034 口罩发放.cpp">
+      <Filter>天梯赛训练集\L2\4.13</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-035 完全二叉树的层序遍历.cpp">
+      <Filter>天梯赛训练集\L2\4.13</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-036 网红点打卡攻略.cpp">
+      <Filter>天梯赛训练集\L2\4.13</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-037 包装机.cpp">
+      <Filter>天梯赛训练集\L2\4.13</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-038 病毒溯源.cpp">
+      <Filter>天梯赛训练集\L2\4.13</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-039 清点代码库.cpp">
+      <Filter>天梯赛训练集\L2\4.13</Filter>
+    </ClCompile>
+    <ClCompile Include="L2-040 哲哲打游戏.cpp">
+      <Filter>天梯赛训练集\L2\4.13</Filter>
+    </ClCompile>
+    <ClCompile Include="4.13 P5431 【模板】模意义下的乘法逆元 2.cpp">
+      <Filter>洛谷刷题练\绿题练-普及 + / 提高</Filter>
+    </ClCompile>
+    <ClCompile Include="4.13-B3717 组合数问题.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="4.13-P5094 [USACO04OPEN] MooFest G 加强版.cpp">
+      <Filter>洛谷刷题练\绿题练-普及 + / 提高</Filter>
+    </ClCompile>
+    <ClCompile Include="4.14-B3717 组合数问题.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="4.14-C. Holidays.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-014 周游世界.cpp">
+      <Filter>天梯赛训练集\L3\4.14</Filter>
+    </ClCompile>
+    <ClCompile Include="4.14-P2661 [NOIP 2015 提高组] 信息传递.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="4.14-P3371 【模板】单源最短路径（弱化版）.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="4.14-P2921 [USACO08DEC] Trick or Treat on the Farm G.cpp">
+      <Filter>洛谷刷题练\绿题练-普及 + / 提高</Filter>
+    </ClCompile>
+    <ClCompile Include="4.14-P1144 最短路计数.cpp">
+      <Filter>洛谷刷题练\绿题练-普及 + / 提高</Filter>
+    </ClCompile>
+    <ClCompile Include="4.14-P1828 [USACO3.2] 香甜的黄油 Sweet Butter.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-015 球队“食物链”.cpp">
+      <Filter>天梯赛训练集\L3\4.14</Filter>
+    </ClCompile>
+    <ClCompile Include="4.14-P5905 【模板】全源最短路（Johnson）.cpp">
+      <Filter>洛谷刷题练\绿题练-普及 + / 提高</Filter>
+    </ClCompile>
+    <ClCompile Include="1-C. Find the Zero.cpp">
+      <Filter>每日训练\四月\4.15</Filter>
+    </ClCompile>
+    <ClCompile Include="2-F. The 67th Tree Problem.cpp">
+      <Filter>每日训练\四月\4.15</Filter>
+    </ClCompile>
+    <ClCompile Include="3-A. Interval Mod.cpp">
+      <Filter>每日训练\四月\4.15</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-016 二叉搜索树的结构.cpp">
+      <Filter>天梯赛训练集\L3\4.15</Filter>
+    </ClCompile>
+    <ClCompile Include="4-C. Where%27s My Water.cpp">
+      <Filter>每日训练\四月\4.15</Filter>
+    </ClCompile>
+    <ClCompile Include="5-D. Alternating Path.cpp">
+      <Filter>每日训练\四月\4.15</Filter>
+    </ClCompile>
+    <ClCompile Include="L3-017 森森快递.cpp">
+      <Filter>天梯赛训练集\L3\4.15</Filter>
+    </ClCompile>
+    <ClCompile Include="4.15-P1142 [ECNA 1994] 轰炸.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="6-B. One Night At Freddy%27s.cpp">
+      <Filter>每日训练\四月\4.15</Filter>
+    </ClCompile>
+    <ClCompile Include="1-C. Grid Covering.cpp">
+      <Filter>每日训练\四月\4.16</Filter>
+    </ClCompile>
+    <ClCompile Include="2-C. Median Splits.cpp">
+      <Filter>每日训练\四月\4.16</Filter>
+    </ClCompile>
+    <ClCompile Include="4.16-P1009 [NOIP 1998 普及组] 阶乘之和.cpp">
+      <Filter>洛谷刷题练\橙题练-普及 -</Filter>
+    </ClCompile>
+    <ClCompile Include="1-B. Books.cpp">
+      <Filter>每日训练\四月\4.17</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF2205C Simons and Posting Blogs.cpp">
+      <Filter>每日训练\四月\4.17</Filter>
+    </ClCompile>
+    <ClCompile Include="3-CF2203C Test Generator.cpp">
+      <Filter>每日训练\四月\4.17</Filter>
+    </ClCompile>
+    <ClCompile Include="4-CF2205D Simons and Beating Peaks.cpp">
+      <Filter>每日训练\四月\4.17</Filter>
+    </ClCompile>
+    <ClCompile Include="4.17-P1141 01迷宫.cpp">
+      <Filter>洛谷刷题练\黄题练-普及 / 提高 -</Filter>
+    </ClCompile>
+    <ClCompile Include="A-Reachability Count.cpp">
+      <Filter>比赛\牛客周赛\4.17-牛客练习赛151</Filter>
+    </ClCompile>
+    <ClCompile Include="B-Strictly Increasing.cpp">
+      <Filter>比赛\牛客周赛\4.17-牛客练习赛151</Filter>
+    </ClCompile>
+    <ClCompile Include="C-Swap Sorting.cpp">
+      <Filter>比赛\牛客周赛\4.17-牛客练习赛151</Filter>
+    </ClCompile>
+    <ClCompile Include="D-Orientation Maximize.cpp">
+      <Filter>比赛\牛客周赛\4.17-牛客练习赛151</Filter>
+    </ClCompile>
+    <ClCompile Include="E-AND XOR.cpp">
+      <Filter>比赛\牛客周赛\4.17-牛客练习赛151</Filter>
+    </ClCompile>
+    <ClCompile Include="A-小红的区间计数.cpp">
+      <Filter>比赛\牛客周赛\4.19-牛客周赛 Round 140</Filter>
+    </ClCompile>
+    <ClCompile Include="B-小红的牛魔.cpp">
+      <Filter>比赛\牛客周赛\4.19-牛客周赛 Round 140</Filter>
+    </ClCompile>
+    <ClCompile Include="C-小红的矩阵计数.cpp">
+      <Filter>比赛\牛客周赛\4.19-牛客周赛 Round 140</Filter>
+    </ClCompile>
+    <ClCompile Include="D-小红的排序（easy）.cpp">
+      <Filter>比赛\牛客周赛\4.19-牛客周赛 Round 140</Filter>
+    </ClCompile>
+    <ClCompile Include="E-小红的排序（hard）.cpp">
+      <Filter>比赛\牛客周赛\4.19-牛客周赛 Round 140</Filter>
+    </ClCompile>
+    <ClCompile Include="F-小红的三角形构造.cpp">
+      <Filter>比赛\牛客周赛\4.19-牛客周赛 Round 140</Filter>
+    </ClCompile>
+    <ClCompile Include="G-小红的生成树构造.cpp">
+      <Filter>比赛\牛客周赛\4.19-牛客周赛 Round 140</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF1466C Canine poetry.cpp">
+      <Filter>每日训练\四月\4.21</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF1694B Paranoid String.cpp">
+      <Filter>每日训练\四月\4.21</Filter>
+    </ClCompile>
+    <ClCompile Include="3-P10463 Interval GCD.cpp">
+      <Filter>每日训练\四月\4.21</Filter>
+    </ClCompile>
+    <ClCompile Include="4-CF1665D GCD Guess.cpp">
+      <Filter>每日训练\四月\4.21</Filter>
+    </ClCompile>
+    <ClCompile Include="5-CF1458A Row GCD.cpp">
+      <Filter>每日训练\四月\4.21</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF1741E Sending a Sequence Over the Network.cpp">
+      <Filter>每日训练\四月\4.22</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF2131E Adjacent XOR.cpp">
+      <Filter>每日训练\四月\4.22</Filter>
+    </ClCompile>
+    <ClCompile Include="3-CF2202B ABAB Construction.cpp">
+      <Filter>每日训练\四月\4.22</Filter>
+    </ClCompile>
+    <ClCompile Include="4-CF1042D Petya and Array.cpp">
+      <Filter>每日训练\四月\4.22</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF2049D Shift + Esc.cpp">
+      <Filter>每日训练\四月\4.23</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF1413C Perform Easily.cpp">
+      <Filter>每日训练\四月\4.23</Filter>
+    </ClCompile>
+    <ClCompile Include="3-CF1579D Productive Meeting.cpp">
+      <Filter>每日训练\四月\4.23</Filter>
+    </ClCompile>
+    <ClCompile Include="4-CF587C Duff in the Army.cpp">
+      <Filter>每日训练\四月\4.23</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF1560F2 Nearest Beautiful Number (hard version).cpp">
+      <Filter>每日训练\四月\4.24</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF1862F Magic Will Save the World.cpp">
+      <Filter>每日训练\四月\4.24</Filter>
+    </ClCompile>
+    <ClCompile Include="3-CF2116B Gellyfish and Baby%27s Breath.cpp">
+      <Filter>每日训练\四月\4.24</Filter>
+    </ClCompile>
+    <ClCompile Include="4-CF1793B Fedya and Array.cpp">
+      <Filter>每日训练\四月\4.24</Filter>
+    </ClCompile>
+    <ClCompile Include="A-下棋.cpp">
+      <Filter>比赛\牛客周赛\4.24-牛客练习赛152</Filter>
+    </ClCompile>
+    <ClCompile Include="B-元素.cpp">
+      <Filter>比赛\牛客周赛\4.24-牛客练习赛152</Filter>
+    </ClCompile>
+    <ClCompile Include="C-构造.cpp">
+      <Filter>比赛\牛客周赛\4.24-牛客练习赛152</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF1547F Array Stabilization %28GCD version%29.cpp">
+      <Filter>每日训练\四月\4.25</Filter>
+    </ClCompile>
+    <ClCompile Include="J. Worldwide Playlist.cpp">
+      <Filter>cf刷题练</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF2072C Creating Keys for StORages Has Become My Main Skill.cpp">
+      <Filter>每日训练\四月\4.27</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF2009F Firefly%27s Queries.cpp">
+      <Filter>每日训练\四月\4.27</Filter>
+    </ClCompile>
+    <ClCompile Include="3-CF2044H Hard Demon Problem.cpp">
+      <Filter>每日训练\四月\4.27</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF2119C A Good Problem.cpp">
+      <Filter>每日训练\四月\4.28</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF2048C Kevin and Binary Strings.cpp">
+      <Filter>每日训练\四月\4.28</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF2163C Monopati.cpp">
+      <Filter>每日训练\四月\4.29</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF2045A Scrambled Scrabble.cpp">
+      <Filter>每日训练\四月\4.29</Filter>
+    </ClCompile>
+    <ClCompile Include="1-AT_abc282_e [ABC282E] Choose Two and Eat One.cpp">
+      <Filter>每日训练\四月\4.30</Filter>
+    </ClCompile>
+    <ClCompile Include="2-AT_arc189_d [ARC189D] Takahashi is Slime.cpp">
+      <Filter>每日训练\四月\4.30</Filter>
+    </ClCompile>
+    <ClCompile Include="3-CF2019B All Pairs Segments.cpp">
+      <Filter>每日训练\四月\4.30</Filter>
+    </ClCompile>
+    <ClCompile Include="4-CF1923C Find B.cpp">
+      <Filter>每日训练\四月\4.30</Filter>
+    </ClCompile>
+    <ClCompile Include="5-CF1850E Cardboard for Pictures.cpp">
+      <Filter>每日训练\四月\4.30</Filter>
+    </ClCompile>
+    <ClCompile Include="6-P16269 [蓝桥杯 2026 省 Java B 组] 量子态叠加计数器.cpp">
+      <Filter>每日训练\四月\4.30</Filter>
+    </ClCompile>
+    <ClCompile Include="1-P3128 [USACO15DEC] Max Flow P.cpp">
+      <Filter>每日训练\五月\5.5</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF2159A MAD Interactive Problem.cpp">
+      <Filter>每日训练\五月\5.5</Filter>
+    </ClCompile>
+    <ClCompile Include="A. Zhily and Array Operating.cpp">
+      <Filter>每日训练\五月\5.6</Filter>
+    </ClCompile>
+    <ClCompile Include="B. Zhily and Mex and Max.cpp">
+      <Filter>每日训练\五月\5.6</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Zhily and Bracket Swapping.cpp">
+      <Filter>每日训练\五月\5.6</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF611C New Year and Domino.cpp">
+      <Filter>每日训练\五月\5.7</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF858C Did you mean.cpp">
+      <Filter>每日训练\五月\5.7</Filter>
+    </ClCompile>
+    <ClCompile Include="3-CF2175B XOR Array.cpp">
+      <Filter>每日训练\五月\5.7</Filter>
+    </ClCompile>
+    <ClCompile Include="4-CF706D Vasiliy%27s Multiset.cpp">
+      <Filter>每日训练\五月\5.7</Filter>
+    </ClCompile>
+    <ClCompile Include="5-CF842D Vitya and Strange Lesson.cpp">
+      <Filter>每日训练\五月\5.7</Filter>
+    </ClCompile>
+    <ClCompile Include="6-P3117 [USACO15JAN] Cow Rectangles G.cpp">
+      <Filter>每日训练\五月\5.7</Filter>
+    </ClCompile>
+    <ClCompile Include="1-P1578 [WC2002] 奶牛浴场.cpp">
+      <Filter>每日训练\五月\5.8</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF602B Approximating a Constant Range.cpp">
+      <Filter>每日训练\五月\5.8</Filter>
+    </ClCompile>
+    <ClCompile Include="3-CF1691D Max GEQ Sum.cpp">
+      <Filter>每日训练\五月\5.8</Filter>
+    </ClCompile>
+    <ClCompile Include="A-出题需要 rating.cpp">
+      <Filter>比赛\牛客周赛\5.8-牛客小白月赛132</Filter>
+    </ClCompile>
+    <ClCompile Include="B-出题需要语文.cpp">
+      <Filter>比赛\牛客周赛\5.8-牛客小白月赛132</Filter>
+    </ClCompile>
+    <ClCompile Include="C-出题需要加法.cpp">
+      <Filter>比赛\牛客周赛\5.8-牛客小白月赛132</Filter>
+    </ClCompile>
+    <ClCompile Include="D-出题需要构造.cpp">
+      <Filter>比赛\牛客周赛\5.8-牛客小白月赛132</Filter>
+    </ClCompile>
+    <ClCompile Include="E-出题需要魔法.cpp">
+      <Filter>比赛\牛客周赛\5.8-牛客小白月赛132</Filter>
+    </ClCompile>
+    <ClCompile Include="F-出题需要树论.cpp">
+      <Filter>比赛\牛客周赛\5.8-牛客小白月赛132</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF1915G Bicycles.cpp">
+      <Filter>每日训练\五月\5.11</Filter>
+    </ClCompile>
+    <ClCompile Include="2-P2879 [USACO07JAN] Tallest Cow S.cpp">
+      <Filter>每日训练\五月\5.11</Filter>
+    </ClCompile>
+    <ClCompile Include="Test.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF1822G2 Magic Triples (Hard Version).cpp">
+      <Filter>每日训练\五月\5.13</Filter>
+    </ClCompile>
+    <ClCompile Include="2-P1043 [NOIP 2003 普及组] 数字游戏.cpp">
+      <Filter>每日训练\五月\5.13</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF1200E Compress Words.cpp">
+      <Filter>每日训练\五月\5.14</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF1328E Tree Queries.cpp">
+      <Filter>每日训练\五月\5.14</Filter>
+    </ClCompile>
+    <ClCompile Include="3-CF1401D Maximum Distributed Tree.cpp">
+      <Filter>每日训练\五月\5.14</Filter>
+    </ClCompile>
+    <ClCompile Include="4-CF1637D Yet Another Minimization Problem.cpp">
+      <Filter>每日训练\五月\5.14</Filter>
+    </ClCompile>
+    <ClCompile Include="5-CF1207F Remainder Problem.cpp">
+      <Filter>每日训练\五月\5.14</Filter>
+    </ClCompile>
+    <ClCompile Include="6-CF1006F Xor-Paths.cpp">
+      <Filter>每日训练\五月\5.14</Filter>
+    </ClCompile>
+    <ClCompile Include="7-P1027 [NOIP 2001 提高组] Car 的旅行路线.cpp">
+      <Filter>每日训练\五月\5.14</Filter>
+    </ClCompile>
+    <ClCompile Include="A-「LAOI-19」同理，后面忘了.cpp">
+      <Filter>比赛\牛客周赛\5.15-牛客挑战赛88</Filter>
+    </ClCompile>
+    <ClCompile Include="B-「LAOI-19」新建题目.cpp">
+      <Filter>比赛\牛客周赛\5.15-牛客挑战赛88</Filter>
+    </ClCompile>
+    <ClCompile Include="A-舞者僵尸.cpp">
+      <Filter>gdcpc</Filter>
+    </ClCompile>
+    <ClCompile Include="B-梦中星河.cpp">
+      <Filter>gdcpc</Filter>
+    </ClCompile>
+    <ClCompile Include="I-聪明猪的考验.cpp">
+      <Filter>gdcpc</Filter>
+    </ClCompile>
+    <ClCompile Include="H-金银岛.cpp">
+      <Filter>gdcpc</Filter>
+    </ClCompile>
+    <ClCompile Include="L-二人游戏.cpp">
+      <Filter>gdcpc</Filter>
+    </ClCompile>
+    <ClCompile Include="1-P4995 跳跳！.cpp">
+      <Filter>洛谷 Part 2 基础算法</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF1363B Subsequence Hate.cpp">
+      <Filter>每日训练\五月\5.19</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF1383B GameGame.cpp">
+      <Filter>每日训练\五月\5.19</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF1194D 1-2-K Game.cpp">
+      <Filter>每日训练\五月\5.20</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF865D Buy Low Sell High.cpp">
+      <Filter>每日训练\五月\5.20</Filter>
+    </ClCompile>
+    <ClCompile Include="A. Optimal Purchase.cpp">
+      <Filter>每日训练\五月\5.20\cf2230%28div2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="B. Digit String.cpp">
+      <Filter>每日训练\五月\5.20\cf2230%28div2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Arrange the Numbers in a Circle.cpp">
+      <Filter>每日训练\五月\5.20\cf2230%28div2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="D. Good Schedule.cpp">
+      <Filter>每日训练\五月\5.20\cf2230%28div2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF1404B Tree Tag.cpp">
+      <Filter>每日训练\五月\5.21</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF730I Olympiad in Programming and Sports.cpp">
+      <Filter>每日训练\五月\5.21</Filter>
+    </ClCompile>
+    <ClCompile Include="3-CF1702G2 Passable Paths (hard version).cpp">
+      <Filter>每日训练\五月\5.21</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF1183H Subsequences (hard version).cpp">
+      <Filter>每日训练\五月\5.22</Filter>
+    </ClCompile>
+    <ClCompile Include="2-CF1156D 0-1-Tree.cpp">
+      <Filter>每日训练\五月\5.22</Filter>
+    </ClCompile>
+    <ClCompile Include="A-字符插入.cpp">
+      <Filter>比赛\牛客周赛\5.22-牛客练习赛153</Filter>
+    </ClCompile>
+    <ClCompile Include="B-前缀和.cpp">
+      <Filter>比赛\牛客周赛\5.22-牛客练习赛153</Filter>
+    </ClCompile>
+    <ClCompile Include="C-博弈.cpp">
+      <Filter>比赛\牛客周赛\5.22-牛客练习赛153</Filter>
+    </ClCompile>
+    <ClCompile Include="D-异或和I.cpp">
+      <Filter>比赛\牛客周赛\5.22-牛客练习赛153</Filter>
+    </ClCompile>
+    <ClCompile Include="A-CF1398C Good Subarrays.cpp">
+      <Filter>cf刷题练\模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="A-小红的好串.cpp">
+      <Filter>比赛\牛客周赛\5.24-牛客周赛 Round 145</Filter>
+    </ClCompile>
+    <ClCompile Include="B-小红的好串计数.cpp">
+      <Filter>比赛\牛客周赛\5.24-牛客周赛 Round 145</Filter>
+    </ClCompile>
+    <ClCompile Include="C-小红的染色平均数.cpp">
+      <Filter>比赛\牛客周赛\5.24-牛客周赛 Round 145</Filter>
+    </ClCompile>
+    <ClCompile Include="F-小红的好串构造.cpp">
+      <Filter>比赛\牛客周赛\5.24-牛客周赛 Round 145</Filter>
+    </ClCompile>
+    <ClCompile Include="D-小红的排列构造.cpp">
+      <Filter>比赛\牛客周赛\5.24-牛客周赛 Round 145</Filter>
+    </ClCompile>
+    <ClCompile Include="E-小红的染色生成树.cpp">
+      <Filter>比赛\牛客周赛\5.24-牛客周赛 Round 145</Filter>
+    </ClCompile>
+    <ClCompile Include="B-CF1583B Omkar and Heavenly Tree.cpp">
+      <Filter>cf刷题练\模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="C-CF1514C Product 1 Modulo N.cpp">
+      <Filter>cf刷题练\模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="D-CF1426D Non-zero Segments.cpp">
+      <Filter>cf刷题练\模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="T-CF920E Connected Components.cpp">
+      <Filter>cf刷题练\模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="S-CF1076D Edge Deletion.cpp">
+      <Filter>cf刷题练\模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="R-CF1303D Fill The Bag.cpp">
+      <Filter>cf刷题练\模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="5.26-P1167 刷题.cpp">
+      <Filter>每日训练\五月</Filter>
+    </ClCompile>
+    <ClCompile Include="P-CF936B Sleepy Game.cpp">
+      <Filter>cf刷题练\模拟赛</Filter>
+    </ClCompile>
+    <ClCompile Include="F-屏峰.cpp">
+      <Filter>gxcpc</Filter>
+    </ClCompile>
+    <ClCompile Include="H-小Z怎么又在打游戏.cpp">
+      <Filter>gxcpc</Filter>
+    </ClCompile>
+    <ClCompile Include="J-山脊封锁.cpp">
+      <Filter>gxcpc</Filter>
+    </ClCompile>
+    <ClCompile Include="1-P2671 [NOIP 2015 普及组] 求和.cpp">
+      <Filter>2026蓝桥杯国赛\6.2</Filter>
+    </ClCompile>
+    <ClCompile Include="2-P8775 [蓝桥杯 2022 省 A] 青蛙过河.cpp">
+      <Filter>2026蓝桥杯国赛\6.2</Filter>
+    </ClCompile>
+    <ClCompile Include="3-U558844 小苯的排列计数.cpp">
+      <Filter>2026蓝桥杯国赛\6.2</Filter>
+    </ClCompile>
+    <ClCompile Include="4-P10912 [蓝桥杯 2024 国 B] 数星星.cpp">
+      <Filter>2026蓝桥杯国赛\6.2</Filter>
+    </ClCompile>
+    <ClCompile Include="5-CF1954D Colored Balls.cpp">
+      <Filter>2026蓝桥杯国赛\6.2</Filter>
+    </ClCompile>
+    <ClCompile Include="6-AT_abc359_e [ABC359E] Water Tank.cpp">
+      <Filter>2026蓝桥杯国赛\6.3</Filter>
+    </ClCompile>
+    <ClCompile Include="7-CF547B Mike and Feet.cpp">
+      <Filter>2026蓝桥杯国赛\6.3</Filter>
+    </ClCompile>
+    <ClCompile Include="8-CF1437E Make It Increasing.cpp">
+      <Filter>2026蓝桥杯国赛\6.3</Filter>
+    </ClCompile>
+    <ClCompile Include="9-P10556 [ICPC 2024 Xi%27an I] Make Them Straight.cpp">
+      <Filter>2026蓝桥杯国赛\6.3</Filter>
+    </ClCompile>
+    <ClCompile Include="10-CF2014H Robin Hood Archery.cpp">
+      <Filter>2026蓝桥杯国赛\6.3</Filter>
+    </ClCompile>
+    <ClCompile Include="11-P1725 琪露诺.cpp">
+      <Filter>2026蓝桥杯国赛\6.3</Filter>
+    </ClCompile>
+    <ClCompile Include="12-P10911 [蓝桥杯 2024 国 B] 数位翻转.cpp">
+      <Filter>2026蓝桥杯国赛\6.3</Filter>
+    </ClCompile>
+    <ClCompile Include="13-CF1990D Grid Puzzle.cpp">
+      <Filter>2026蓝桥杯国赛\6.3</Filter>
+    </ClCompile>
+    <ClCompile Include="14-CF2014F Sheriff%27s Defense.cpp">
+      <Filter>2026蓝桥杯国赛\6.4</Filter>
+    </ClCompile>
+    <ClCompile Include="15-P4342 [IOI 1998] Polygon.cpp">
+      <Filter>2026蓝桥杯国赛\6.4</Filter>
+    </ClCompile>
+    <ClCompile Include="16-CF1092F Tree with Maximum Cost.cpp">
+      <Filter>2026蓝桥杯国赛\6.4</Filter>
+    </ClCompile>
+    <ClCompile Include="17-P8774 [蓝桥杯 2022 省 A] 爬树的甲壳虫.cpp">
+      <Filter>2026蓝桥杯国赛\6.5</Filter>
+    </ClCompile>
+    <ClCompile Include="18-AT_abc359_d [ABC359D] Avoid K Palindrome.cpp">
+      <Filter>2026蓝桥杯国赛\6.5</Filter>
+    </ClCompile>
+    <ClCompile Include="A-Mizuki and Multiset.cpp">
+      <Filter>比赛\牛客周赛\6.5-牛客练习赛154</Filter>
+    </ClCompile>
+    <ClCompile Include="B-Mizuki and Mex.cpp">
+      <Filter>比赛\牛客周赛\6.5-牛客练习赛154</Filter>
+    </ClCompile>
+    <ClCompile Include="C-Mizuki and (Mod M).cpp">
+      <Filter>比赛\牛客周赛\6.5-牛客练习赛154</Filter>
+    </ClCompile>
+    <ClCompile Include="A-小红的字符串计数.cpp">
+      <Filter>比赛\牛客周赛\6.7-牛客周赛 Round 147</Filter>
+    </ClCompile>
+    <ClCompile Include="B-小红打舞萌.cpp">
+      <Filter>比赛\牛客周赛\6.7-牛客周赛 Round 147</Filter>
+    </ClCompile>
+    <ClCompile Include="C-魔物76.cpp">
+      <Filter>比赛\牛客周赛\6.7-牛客周赛 Round 147</Filter>
+    </ClCompile>
+    <ClCompile Include="D-小红的子序列.cpp">
+      <Filter>比赛\牛客周赛\6.7-牛客周赛 Round 147</Filter>
+    </ClCompile>
+    <ClCompile Include="E-小红的受欢迎子串.cpp">
+      <Filter>比赛\牛客周赛\6.7-牛客周赛 Round 147</Filter>
+    </ClCompile>
+    <ClCompile Include="A. AI Project Development.cpp">
+      <Filter>比赛\cf比赛\6.9-Educational Codeforces Round 191 %28Rated for Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="B. Different Distances.cpp">
+      <Filter>比赛\cf比赛\6.9-Educational Codeforces Round 191 %28Rated for Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Cost of a Bracket Sequence.cpp">
+      <Filter>比赛\cf比赛\6.9-Educational Codeforces Round 191 %28Rated for Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="D. Goods on the Shelf.cpp">
+      <Filter>比赛\cf比赛\6.9-Educational Codeforces Round 191 %28Rated for Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="E1. Permutation Transmission (Easy Version).cpp">
+      <Filter>比赛\cf比赛\6.9-Educational Codeforces Round 191 %28Rated for Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="1-P16513 [GKS 2015 #C] gMatrix.cpp">
+      <Filter>每日训练\六月\6.10</Filter>
+    </ClCompile>
+    <ClCompile Include="1-P16841 [GKS 2021 #B] Increasing Substring.cpp">
+      <Filter>每日训练\六月\6.11</Filter>
+    </ClCompile>
+    <ClCompile Include="1-CF2231B Another Sorting Problem.cpp">
+      <Filter>每日训练\六月\6.12</Filter>
+    </ClCompile>
+    <ClCompile Include="2-D. XOR, Expression and Two Binary Numbers.cpp">
+      <Filter>每日训练\六月\6.12</Filter>
+    </ClCompile>
+    <ClCompile Include="3-C. Vessels, Heights and Two Versions (Easy Version).cpp">
+      <Filter>每日训练\六月\6.12</Filter>
+    </ClCompile>
+    <ClCompile Include="A-T760909 「MierOI R2」雨之城.cpp">
+      <Filter>比赛\洛谷比赛\6.13-【LGR-286-Div.3】洛谷基础赛 #35 &amp; MierOI Round 2</Filter>
+    </ClCompile>
+    <ClCompile Include="B-T763483 「MierOI R2」烁雨.cpp">
+      <Filter>比赛\洛谷比赛\6.13-【LGR-286-Div.3】洛谷基础赛 #35 &amp; MierOI Round 2</Filter>
+    </ClCompile>
+    <ClCompile Include="C-T759759 「MierOI R2」命日.cpp">
+      <Filter>比赛\洛谷比赛\6.13-【LGR-286-Div.3】洛谷基础赛 #35 &amp; MierOI Round 2</Filter>
+    </ClCompile>
+    <ClCompile Include="A - Secret Numbers.cpp">
+      <Filter>比赛\atcoder比赛\6.13-CodeQUEEN 2026 -qual- %28AtCoder Beginner Contest 462%29</Filter>
+    </ClCompile>
+    <ClCompile Include="B - Gift.cpp">
+      <Filter>比赛\atcoder比赛\6.13-CodeQUEEN 2026 -qual- %28AtCoder Beginner Contest 462%29</Filter>
+    </ClCompile>
+    <ClCompile Include="C - Not Covered Points.cpp">
+      <Filter>比赛\atcoder比赛\6.13-CodeQUEEN 2026 -qual- %28AtCoder Beginner Contest 462%29</Filter>
+    </ClCompile>
+    <ClCompile Include="D - Accomplice.cpp">
+      <Filter>比赛\atcoder比赛\6.13-CodeQUEEN 2026 -qual- %28AtCoder Beginner Contest 462%29</Filter>
+    </ClCompile>
+    <ClCompile Include="E - Alternating Costs.cpp">
+      <Filter>比赛\atcoder比赛\6.13-CodeQUEEN 2026 -qual- %28AtCoder Beginner Contest 462%29</Filter>
+    </ClCompile>
+    <ClCompile Include="A-小红的追及问题.cpp">
+      <Filter>比赛\牛客周赛\6.14-牛客周赛 Round 148</Filter>
+    </ClCompile>
+    <ClCompile Include="B-小红的好数.cpp">
+      <Filter>比赛\牛客周赛\6.14-牛客周赛 Round 148</Filter>
+    </ClCompile>
+    <ClCompile Include="C-小红的小苯.cpp">
+      <Filter>比赛\牛客周赛\6.14-牛客周赛 Round 148</Filter>
+    </ClCompile>
+    <ClCompile Include="D-小红的最小路径.cpp">
+      <Filter>比赛\牛客周赛\6.14-牛客周赛 Round 148</Filter>
+    </ClCompile>
+    <ClCompile Include="E-小芳的数组操作.cpp">
+      <Filter>比赛\牛客周赛\6.14-牛客周赛 Round 148</Filter>
+    </ClCompile>
+    <ClCompile Include="1-C1. Seating Arrangement (Easy Version).cpp">
+      <Filter>每日训练\六月\6.15</Filter>
+    </ClCompile>
+    <ClCompile Include="A. Euclid, Sequence and Two Numbers.cpp">
+      <Filter>每日训练\六月\6.17</Filter>
+    </ClCompile>
+    <ClCompile Include="B. Palindrome, Twelve and Two Terms.cpp">
+      <Filter>每日训练\六月\6.17</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Vessels, Heights and Two Versions (Easy Version).cpp">
+      <Filter>每日训练\六月\6.17</Filter>
+    </ClCompile>
+    <ClCompile Include="F. Vessels, Heights and Two Versions (Hard Version).cpp">
+      <Filter>每日训练\六月\6.17</Filter>
+    </ClCompile>
+    <ClCompile Include="A. Destroying Towers.cpp">
+      <Filter>比赛\cf比赛\6.18-Order Capital Round 2 %28Codeforces Round 1104, Div. 1 + Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="B. Annoying the Ghost.cpp">
+      <Filter>比赛\cf比赛\6.18-Order Capital Round 2 %28Codeforces Round 1104, Div. 1 + Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Duck Surplus.cpp">
+      <Filter>比赛\cf比赛\6.18-Order Capital Round 2 %28Codeforces Round 1104, Div. 1 + Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="A-橙猫猫的放糖游戏.cpp">
+      <Filter>比赛\第二届布莱德曼杯</Filter>
+    </ClCompile>
+    <ClCompile Include="E-DoroDoro!!!.cpp">
+      <Filter>比赛\第二届布莱德曼杯</Filter>
+    </ClCompile>
+    <ClCompile Include="J-灯光管理.cpp">
+      <Filter>比赛\第二届布莱德曼杯</Filter>
+    </ClCompile>
+    <ClCompile Include="A. Another Puzzle from Papyrus.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1106 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="B. Crimson Triples.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1106 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Village Guilds.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1106 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="D. Storming Arasaka.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1106 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="A. Another Popcount Problem.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1105 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="B. AI Finds Nothing Here.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1105 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Nim Game Is XOR Game.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1105 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="T710248 轻舟已过.cpp">
+      <Filter>比赛\洛谷比赛\【LGR-288-Div.2】洛谷 7 月月赛 I &amp; lnOI Round 1</Filter>
+    </ClCompile>
+    <ClCompile Include="T751548 掷出重围.cpp">
+      <Filter>比赛\洛谷比赛\【LGR-288-Div.2】洛谷 7 月月赛 I &amp; lnOI Round 1</Filter>
+    </ClCompile>
+    <ClCompile Include="A-小红的倍数构造.cpp">
+      <Filter>比赛\牛客周赛\牛客周赛 Round 152</Filter>
+    </ClCompile>
+    <ClCompile Include="B-小红的连通块构造.cpp">
+      <Filter>比赛\牛客周赛\牛客周赛 Round 152</Filter>
+    </ClCompile>
+    <ClCompile Include="C-小红的基环树.cpp">
+      <Filter>比赛\牛客周赛\牛客周赛 Round 152</Filter>
+    </ClCompile>
+    <ClCompile Include="D-小红的计算几何.cpp">
+      <Filter>比赛\牛客周赛\牛客周赛 Round 152</Filter>
+    </ClCompile>
+    <ClCompile Include="E-小红的不相邻取数.cpp">
+      <Filter>比赛\牛客周赛\牛客周赛 Round 152</Filter>
+    </ClCompile>
+    <ClCompile Include="D. Decidophobia.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1105 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="E-Permutation Evaluation.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营1</Filter>
+    </ClCompile>
+    <ClCompile Include="A-2090 Virus.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营1</Filter>
+    </ClCompile>
+    <ClCompile Include="F-Permutation Generation.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营1</Filter>
+    </ClCompile>
+    <ClCompile Include="J-Show Hand.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营1</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Precision Error.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营1</Filter>
+    </ClCompile>
+    <ClCompile Include="A. farmpiggie and Subset Sum.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1108 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="B. ezraft and Array.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1108 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="C. 0mar and Alternating Sums.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1108 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="D. diss_quack and Array Game.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1108 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="B-Bitwise Maximization.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营2</Filter>
+    </ClCompile>
+    <ClCompile Include="M-Maybe Connected.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营2</Filter>
+    </ClCompile>
+    <ClCompile Include="N-Narrow to Median.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营2</Filter>
+    </ClCompile>
+    <ClCompile Include="G-GCD Graph.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营2</Filter>
+    </ClCompile>
+    <ClCompile Include="K-Turn-by-Turn Navigation.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营3</Filter>
+    </ClCompile>
+    <ClCompile Include="L-Uphill Duel.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营3</Filter>
+    </ClCompile>
+    <ClCompile Include="A-Bitmask.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营3</Filter>
+    </ClCompile>
+    <ClCompile Include="B-Buy One More.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营3</Filter>
+    </ClCompile>
+    <ClCompile Include="A-A. Zero Sum.cpp">
+      <Filter>比赛\cf比赛\Codeforces Round 1111 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="A-小红的类型转换.cpp">
+      <Filter>比赛\牛客周赛\7.26-牛客周赛 Round 154</Filter>
+    </ClCompile>
+    <ClCompile Include="B-小红的矩阵构造2.cpp">
+      <Filter>比赛\牛客周赛\7.26-牛客周赛 Round 154</Filter>
+    </ClCompile>
+    <ClCompile Include="C-小红的序列删除.cpp">
+      <Filter>比赛\牛客周赛\7.26-牛客周赛 Round 154</Filter>
+    </ClCompile>
+    <ClCompile Include="D-小红的01串.cpp">
+      <Filter>比赛\牛客周赛\7.26-牛客周赛 Round 154</Filter>
+    </ClCompile>
+    <ClCompile Include="E-小红的子数组删除.cpp">
+      <Filter>比赛\牛客周赛\7.26-牛客周赛 Round 154</Filter>
+    </ClCompile>
+    <ClCompile Include="N-Welcome to HIT.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营5</Filter>
+    </ClCompile>
+    <ClCompile Include="K-Sequence（Mex Version.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营5</Filter>
+    </ClCompile>
+    <ClCompile Include="E-Koishi and Function.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营5</Filter>
+    </ClCompile>
+    <ClCompile Include="L-Matrix.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营5</Filter>
+    </ClCompile>
+    <ClCompile Include="H-Hard Problem.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营6</Filter>
+    </ClCompile>
+    <ClCompile Include="D-Divisibility.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营6</Filter>
+    </ClCompile>
+    <ClCompile Include="K-D-Mail Institution Codes.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营7</Filter>
+    </ClCompile>
+    <ClCompile Include="L-Bobo%27s Lucky Modulo.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营7</Filter>
+    </ClCompile>
+    <ClCompile Include="A. You Delete, I Delete.cpp">
+      <Filter>26暑期集训\8.11\Codeforces Round 1113 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="B. Merge to Match.cpp">
+      <Filter>26暑期集训\8.11\Codeforces Round 1113 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Maximize the Score.cpp">
+      <Filter>26暑期集训\8.11\Codeforces Round 1113 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="D. Good Pair Queries.cpp">
+      <Filter>26暑期集训\8.11\Codeforces Round 1113 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="E. Excuse for Breaks.cpp">
+      <Filter>26暑期集训\8.11\Codeforces Round 1113 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="P1164 小 A 点菜.cpp">
+      <Filter>26暑期集训\8.11</Filter>
+    </ClCompile>
+    <ClCompile Include="A. Threshold Movement.cpp">
+      <Filter>26暑期集训\8.12\Codeforces Round 1112 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="B. String Construction.cpp">
+      <Filter>26暑期集训\8.12\Codeforces Round 1112 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Rank Subsequence.cpp">
+      <Filter>26暑期集训\8.12\Codeforces Round 1112 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="I-Bridge VI.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营8</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Multiplication.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营8</Filter>
+    </ClCompile>
+    <ClCompile Include="H-It%27s Magic, Not a Trick!.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营8</Filter>
+    </ClCompile>
+    <ClCompile Include="B-Deep Finesse.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营8</Filter>
+    </ClCompile>
+    <ClCompile Include="D. Permutation Cuts.cpp">
+      <Filter>26暑期集训\8.13\Codeforces Round 1112 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="E. Double-Rift Dial.cpp">
+      <Filter>26暑期集训\8.13\Codeforces Round 1112 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Pursuit.cpp">
+      <Filter>26暑期集训\8.13</Filter>
+    </ClCompile>
+    <ClCompile Include="A. Dragons.cpp">
+      <Filter>26暑期集训\8.13</Filter>
+    </ClCompile>
+    <ClCompile Include="B. BerSU Ball.cpp">
+      <Filter>26暑期集训\8.13</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Boats Competition.cpp">
+      <Filter>26暑期集训\8.13</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Save More Mice.cpp">
+      <Filter>26暑期集训\8.13</Filter>
+    </ClCompile>
+    <ClCompile Include="B. GCD Compression.cpp">
+      <Filter>26暑期集训\8.14</Filter>
+    </ClCompile>
+    <ClCompile Include="B. Long Number.cpp">
+      <Filter>26暑期集训\8.14</Filter>
+    </ClCompile>
+    <ClCompile Include="D - Megalomania.cpp">
+      <Filter>26暑期集训\8.14</Filter>
+    </ClCompile>
+    <ClCompile Include="C - Energy Drink Collector.cpp">
+      <Filter>26暑期集训\8.14</Filter>
+    </ClCompile>
+    <ClCompile Include="C - City Savers .cpp">
+      <Filter>26暑期集训\8.14</Filter>
+    </ClCompile>
+    <ClCompile Include="B-Bingo Game.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营9</Filter>
+    </ClCompile>
+    <ClCompile Include="H-Set.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营9</Filter>
+    </ClCompile>
+    <ClCompile Include="D-Escape Root.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营9</Filter>
+    </ClCompile>
+    <ClCompile Include="I-Slay the Spire.cpp">
+      <Filter>牛客暑期多校\2026牛客暑期多校训练营9</Filter>
+    </ClCompile>
+    <ClCompile Include="C - Build Stairs.cpp">
+      <Filter>26暑期集训\8.15</Filter>
+    </ClCompile>
+    <ClCompile Include="C - Maximal Value.cpp">
+      <Filter>26暑期集训\8.15</Filter>
+    </ClCompile>
+    <ClCompile Include="C - Fennec vs Monster .cpp">
+      <Filter>26暑期集训\8.15</Filter>
+    </ClCompile>
+    <ClCompile Include="C - Step.cpp">
+      <Filter>26暑期集训\8.15</Filter>
+    </ClCompile>
+    <ClCompile Include="C - Friends and Travel costs .cpp">
+      <Filter>26暑期集训\8.15</Filter>
+    </ClCompile>
+    <ClCompile Include="C - Fair Candy Distribution.cpp">
+      <Filter>26暑期集训\8.15</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Exams.cpp">
+      <Filter>26暑期集训\8.15</Filter>
+    </ClCompile>
+    <ClCompile Include="E. Accidental Victory.cpp">
+      <Filter>26暑期集训\8.15</Filter>
+    </ClCompile>
+    <ClCompile Include="C. Given Length and Sum of Digits.cpp">
+      <Filter>26暑期集训\8.15</Filter>
+    </ClCompile>
+    <ClCompile Include="A. Boss Fight.cpp">
+      <Filter>26暑期集训\8.15\Codeforces Round 1115 %28Div. 2%29</Filter>
+    </ClCompile>
+    <ClCompile Include="B. Always Changing.cpp">
+      <Filter>26暑期集训\8.15\Codeforces Round 1115 %28Div. 2%29</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
